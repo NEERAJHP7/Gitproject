@@ -9,6 +9,7 @@ public class javaprogramme {
 
 	        System.out.println("Sum = " + sum);
 	        System.out.println("Sum = " + sum);
+	        System.out.println("Sum = " + sum);
 	        
 	    }
 
